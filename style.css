@@ -1,0 +1,159 @@
+/* Reset básico */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    color: #333;
+}
+
+.container {
+    background-color: #fff;
+    width: 100%;
+    max-width: 480px;
+    border-radius: 12px;
+    padding: 30px 40px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #4b0082;
+    font-weight: 700;
+    font-size: 2rem;
+}
+
+.input-group {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 25px;
+}
+
+#novaTarefa {
+    flex: 1;
+    padding: 12px 15px;
+    font-size: 1rem;
+    border: 2px solid #764ba2;
+    border-radius: 8px;
+    transition: border-color 0.3s ease;
+}
+
+#novaTarefa:focus {
+    border-color: #667eea;
+    outline: none;
+    box-shadow: 0 0 8px rgba(102, 126, 234, 0.6);
+}
+
+#adicionarTarefa {
+    background-color: #764ba2;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 12px 25px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    box-shadow: 0 4px 8px rgba(118, 75, 162, 0.4);
+}
+
+#adicionarTarefa:hover {
+    background-color: #5a357a;
+    box-shadow: 0 6px 12px rgba(90, 53, 122, 0.6);
+}
+
+#listaTarefas {
+    list-style: none;
+    max-height: 400px;
+    overflow-y: auto;
+}
+
+.tarefa {
+    background-color: #f3f3f3;
+    border-radius: 8px;
+    padding: 12px 15px;
+    margin-bottom: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    transition: background-color 0.3s ease;
+}
+
+.tarefa:hover {
+    background-color: #e0e0e0;
+}
+
+.tarefa span {
+    flex: 1;
+    font-size: 1rem;
+    word-break: break-word;
+}
+
+.tarefa.editando span {
+    display: none;
+}
+
+.tarefa.editando input[type="text"] {
+    flex: 1;
+    padding: 8px 10px;
+    font-size: 1rem;
+    border: 2px solid #764ba2;
+    border-radius: 6px;
+}
+
+.tarefa button {
+    margin-left: 10px;
+    border: none;
+    border-radius: 6px;
+    padding: 6px 12px;
+    font-size: 0.9rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    color: white;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+}
+
+.editar {
+    background-color: #28a745;
+}
+
+.editar:hover {
+    background-color: #1e7e34;
+}
+
+.salvar {
+    background-color: #007bff;
+}
+
+.salvar:hover {
+    background-color: #0056b3;
+}
+
+.deletar {
+    background-color: #dc3545;
+}
+
+.deletar:hover {
+    background-color: #a71d2a;
+}
+
+/* Responsividade */
+@media (max-width: 480px) {
+    .container {
+        padding: 20px;
+    }
+
+    #adicionarTarefa {
+        padding: 12px 15px;
+    }
+}
